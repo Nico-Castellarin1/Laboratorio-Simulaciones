@@ -1,16 +1,18 @@
 import random
 
 def caminar(pasos):
-    x, y = 0, 0
+    x = 0
+    y = 0
     direcciones = [(1, 0), (-1, 0), (0, 1), (0, -1)]
 
     for _ in range(pasos):
         dx, dy = random.choice(direcciones)
         x += dx
         y += dy
+        print("Paso", _ + 1, "Dirección:", dx, dy, "Posición:", x, y)
 
     return x, y
 
-print(caminar(0))
-print(caminar(1))
-print(caminar(100))
+print(caminar(5))
+
+
